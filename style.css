@@ -1,0 +1,292 @@
+*{
+    margin : 0;
+    padding : 0;
+    overflow-x: hidden;
+}
+.header{
+    position : fixed;
+    top : 0 ;
+    width : 100%;
+    background-color: gray;
+    display : flex;
+    flex-direction : row;
+    justify-content : space-between;
+    align-items : center;
+    padding : 30px;
+}
+
+.header ul li {
+    list-style: none;
+}
+
+.header a {
+    text-decoration: none;
+    color : white;
+}
+
+.header li {
+    display : inline-block;
+    margin-right : 50px;
+}
+
+.main {
+    margin-top: 100px;
+    display : flex;
+    flex-wrap : wrap;
+    justify-content: center;
+}
+
+.product {
+    border : 2px solid blueviolet;
+    margin : 10px;
+    max-width: 300px;
+    padding : 30px;
+    text-align: center;
+}
+
+.product a {
+    display : block;
+    text-decoration: none;
+    color : white;
+    background-color: greenyellow;
+    padding : 10px;
+    margin-top : 10px;
+    width : 100%;
+}
+
+.product p {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.product img {
+    width : 150px;
+}
+
+.product_price {
+    opacity: 70%;
+}
+
+.footer{
+    display : flex;
+    justify-content: center;
+    flex-direction : row;
+    background-color : gray;
+    position : fixed;
+    bottom : 0;
+    padding : 20px;
+    width : 100%;
+}
+
+/* register.php */
+
+.register_div {
+    display : flex;
+    flex-wrap : wrap;
+    flex-direction: row;
+    justify-content: center;
+    margin-top : 200px;
+}
+
+.shop_link {
+    display: block;
+    width: 100px;
+    position : fixed;
+    left : 47.5%;
+    top: 12%;
+    text-align: center;
+    text-decoration : none;
+    background-color: lightgreen;
+    padding : 10px;
+}
+
+.register_div input {
+    display : block;
+    padding :15px;
+    margin : 8px;
+}
+
+.register_div textarea {
+    display : block;
+    padding: 15px;
+    margin : 8px;
+    width: 163px;
+}
+
+.register_div a {
+    color : black;
+}
+
+.button {
+    width : 198px;
+    align-items : center;
+    cursor : pointer;
+}
+
+.button:hover {
+    background-color : blue;
+    color : white;
+    transform : scale(1.1);
+}
+
+/* ------------------ */
+
+/* login.php */
+
+.login{
+    position : fixed;
+    top:40%;
+    left: 35%;
+    display : flex;
+    justify-content : center;
+    align-items : center;
+    background-color: darkgray;
+    padding : 30px;
+}
+
+.login a{
+    color : white; 
+}
+
+.login input {
+    display : block;
+    border-radius : 15px 50px;
+    border-bottom : 2px solid darkblue;
+    margin-top : 10px;
+    margin-bottom : 5px;
+    padding :  10px;
+}
+
+.log_button {
+    border : 2px solid darkblue;
+    cursor : pointer;
+    width : 100%;
+    background-color: yellow;
+}
+
+/* ----- */
+
+/* admin/display_product/add_product.php dashboard.php */
+.dashboard_sidebar {
+    position:fixed;
+    top : 0;
+    background-color: darkcyan;
+    width : 200px;
+    height : 100%;
+}
+ 
+.dashboard_sidebar ul li {
+    list-style: none;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.dashboard_sidebar ul li a {
+    display : block;
+    text-decoration: none;
+    color: white;
+    padding : 10px;
+}
+
+.dashboard_sidebar ul li a:hover {
+    background-color: black;
+}
+
+.dashboard-main {
+    margin-left : 200px;
+    padding : 30px;
+}
+/* --------- */
+
+/* add_product.php */
+.add_product {
+    position : relative;
+    padding : 30px;
+    left : 45%;
+    margin-top : 200px;
+}
+
+.add_product input {
+    display: block;
+    margin : 10px;
+    padding : 10px;
+    border-left: 2px solid lightcoral;
+    border-right: 2px solid lightcoral;
+    border-radius : 15px 50px;
+}
+
+.add_product select {
+    display: inline-block;
+    margin : 10px;
+    padding : 10px;
+    border-left: 2px solid lightcoral;
+    border-right: 2px solid lightcoral;
+    border-radius : 15px 50px;
+}
+
+.add_product textarea {
+    display: block;
+    margin : 10px;
+    padding : 10px;
+    width : 10%;
+    border-left: 2px solid lightcoral;
+    border-right: 2px solid lightcoral;
+    border-radius : 15px 50px;
+}
+
+.add_button {
+    width : 10%;
+    background : green;
+    border-radius : 15px 50px;
+    border-left: 2px solid lightcoral;
+    border-right: 2px solid lightcoral;
+    cursor : pointer;
+}
+/* ------ */
+
+/* display_product.php */
+table {
+    width : 100%;
+    border : 1px solid rgb(97, 1, 1);
+}
+
+th{
+    border-top: 1px solid blueviolet;
+}
+
+tr,th,td {
+    padding : 10px;
+    text-align : center;
+    border-bottom : 1px solid blue;
+}
+
+td {
+    background-color: lightblue;
+}
+
+.update {
+    background-color: lightgreen;
+    text-decoration : none;
+    padding : 10px; 
+}
+
+.delete {
+    background-color: lightcoral;
+    text-decoration : none;
+    padding: 10px;
+}
+
+
+/* -------- */
+
+@media(max-width: 400px){
+    .header{
+        display : flex;
+        flex-direction : column;
+    }
+
+    .footer {
+        display : flex;
+        flex-direction: row;
+    }
+}
